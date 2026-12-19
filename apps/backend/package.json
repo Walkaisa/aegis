@@ -32,12 +32,12 @@
 		"zod": "^4.6.5"
 	},
 	"devDependencies": {
-		"@fastify/http-proxy": "^11.6.4",
-		"@types/node": "^24.19.1",
+		"@fastify/http-proxy": "^11.7.2",
+		"@types/node": "^24.19.5",
 		"@types/oidc-provider": "^9.12.1",
 		"@types/semver": "^7.8.0",
-		"tsdown": "^0.23.0",
-		"tsx": "^4.23.15",
+		"tsdown": "^0.23.10",
+		"tsx": "^4.23.16",
 		"typescript": "~7.0.2"
 	}
 }
